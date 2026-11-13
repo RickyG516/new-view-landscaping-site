@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', function () {
     ['Trees & Plantings', 'Trees, shrubs and perennials picked for the spot, not just what looked good at the nursery.'],
     ['Landscape Lighting', 'Path lights, uplighting and accent lighting that show off the work after dark.']
   ];
-  var CITIES = ['Dubuque, IA', 'Asbury, IA', 'Peosta, IA', 'Galena, IL', 'Platteville, WI'];
+  var CITIES = ['Dubuque, IA', 'Asbury, IA', 'Peosta, IA', 'Dyersville, IA', 'Galena, IL', 'Platteville, WI'];
 
   // Page awareness: which service or city is this visitor looking at?
   var PAGE_SERVICE = {
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function () {
   };
   var PAGE_CITY = {
     'landscaping-dubuque-ia': 'Dubuque', 'landscaping-asbury-ia': 'Asbury',
-    'landscaping-peosta-ia': 'Peosta', 'landscaping-galena-il': 'Galena',
+    'landscaping-peosta-ia': 'Peosta', 'landscaping-dyersville-ia': 'Dyersville', 'landscaping-galena-il': 'Galena',
     'landscaping-platteville-wi': 'Platteville'
   };
   var slug = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '');
@@ -143,7 +143,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function showServiceArea() {
-    botSay("We're based in Dubuque, IA and work within about a 30-mile radius, including:");
+    botSay("We're based in Dubuque, IA and work within about a 40-mile radius, including:");
     botSay(CITIES.join(' \u00b7 '));
     setTimeout(function () {
       showOptions([
